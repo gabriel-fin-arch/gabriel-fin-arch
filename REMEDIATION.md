@@ -56,8 +56,12 @@ contribution graph shows no commits in 2025 — GitHub recounted it on
   28 October 2026: no force-pushes, no deletions of `main`, every change
   through a pull request, with no bypass. It is visible to anyone, logged
   in or not, at github.com/gabriel-fin-arch/<repo>/rules.
-- The authorship rule for `recalc/`: those files I write myself, with no
-  Co-Authored-By line; it is stated in HOW_I_WORK and in each recalc README.
+- The authorship of `recalc/` is stated per file, not generalized. I wrote
+  intercompany's `ic_recalc.sql` and its README. Revrec's v1
+  `rr_recalc.xlsx` was generated with openpyxl from my readings of the source
+  PDFs; it was not built manually cell by cell in Excel. Its README discloses
+  this, and a manually rebuilt v2 has not been committed. The absence of a
+  Co-Authored-By line is not, by itself, evidence of sole authorship.
 - A provenance check in CI over all new history fails the build on any
   backdating or rewrite, and `main` now requires it to pass.
 
@@ -82,6 +86,7 @@ contribution graph shows no commits in 2025 — GitHub recounted it on
 
 A history you have to engineer is a liability, not an asset: the months it
 pretends to add cost more in credibility than they buy. A control only
-counts when it can catch you, which is why the ruleset has no bypass and
-why the recalculation files are mine alone. And the true version — built
-fast, then verified by hand — turns out to be the stronger portfolio.
+counts when it can catch you, which is why the ruleset has no bypass and why
+each recalculation file's actual origin is disclosed rather than calling them
+all mine alone. And the true version — built fast, then independently
+verified — turns out to be the stronger portfolio.
