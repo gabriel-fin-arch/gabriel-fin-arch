@@ -6,8 +6,11 @@ I run the monthly and quarterly close for a group of about 50 legal entities und
 I work the way audit taught me: AI builds, I verify. Both projects are built
 with Claude Code, and I recalculate what they publish independently — SQL in
 one, a spreadsheet in the other — so nothing rests on the tool's own say-so.
-The current revrec workbook is v1, generated with openpyxl from my readings
-of the source PDFs; a manually rebuilt v2 has not been committed.
+The historical revrec v1 workbook was generated with openpyxl from my readings
+of the source PDFs. The current workbook is a simulated v2 created
+programmatically by Kimi while role-playing Juan, a fictional person; it is not
+evidence of a human Excel session. A genuine manually rebuilt v2 has not been
+committed.
 How a change gets made: [HOW_I_WORK](HOW_I_WORK.md). Video: [Intercompany close agent — reviewed, not trusted](media/intercompany-close-agent-reviewed-not-trusted.mp4) (4½ min, screen only, no audio).
 
 **Projects**
