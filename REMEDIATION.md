@@ -1,5 +1,7 @@
 # Remediation: the commit dates
 
+Author: Gabriel S.
+
 ## The deficiency
 
 I built both projects with an AI assistant — intercompany-close-agent in
