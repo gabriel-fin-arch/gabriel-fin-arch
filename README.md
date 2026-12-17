@@ -1,5 +1,7 @@
 ### Gabriel S.
 
+Author: Gabriel S. (profile and publication date note).
+
 Senior consolidation accountant, open to remote roles in finance automation.
 I run the monthly and quarterly close for a group of about 50 legal entities under US GAAP.
 

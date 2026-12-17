@@ -1,5 +1,7 @@
 # How I work
 
+Author: Gabriel S. Written with AI assistance. Gabriel also wrote the October review comments, including the five published by script after merge.
+
 How a change to my two projects gets from an idea to `main`, who does what,
 and the rules the work follows. The projects' READMEs say what each one does
 and how it was built; their `PROVENANCE.md` says what happened to their
