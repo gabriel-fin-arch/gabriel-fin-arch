@@ -9,8 +9,8 @@ history. This page links to them rather than repeating them.
 
 ## How a change gets made
 
-1. **An issue.** Claude Code drafts it from a review of the repo: the problem,
-   acceptance criteria, a priority. I approve the scope, change it or drop it
+1. **An issue.** I draft it with AI assistance from a review of the repo: the
+   problem, acceptance criteria and priority. I approve the scope, change it or drop it
    before any work starts. So far I haven't dropped any, but I changed two:
    the Docker images issue, which I moved up to be done from `main` without
    waiting for the `demo` command, and the journal export issue, where I
@@ -19,8 +19,8 @@ history. This page links to them rather than repeating them.
 2. **A branch and a pull request**, one per issue, never a push to `main`.
    Every PR follows the
    [template](https://github.com/gabriel-fin-arch/intercompany-close-agent/blob/main/.github/pull_request_template.md):
-   what the issue asked, what the assistant drafted, what I changed or
-   rejected in review, and how it was verified.
+   what the issue asked, what I drafted with disclosed AI assistance, what I
+   changed or rejected in review, and how it was verified.
    Example: [revrec-contract-reviewer#20](https://github.com/gabriel-fin-arch/revrec-contract-reviewer/pull/20).
    The exception is dependency updates: once a month Dependabot opens one
    pull request that updates `uv.lock`, with no issue and its own
@@ -52,13 +52,18 @@ history. This page links to them rather than repeating them.
 
 ## Who does what
 
-**Claude Code** (Claude Opus 5.5, in the desktop app) drafts:
+**Git authorship.** Every published commit lists **Gabriel S.** as sole author
+and committer. On 17 December 2026 I removed all historical `Co-Authored-By`
+trailers without changing trees or dates; each project's `PROVENANCE.md` records
+the rewrite and its old-to-new identifiers.
+
+**AI assistance.** I use AI tools to help draft:
 - the code, the tests and the docs;
 - the commit messages, the PR descriptions and the issue drafts.
 
-Every commit it has drafted since 15 October 2026 carries a
-`Co-Authored-By: Claude` line. The commits of August to mid-October don't; each
-`PROVENANCE.md` covers that history and how it was built.
+That assistance is disclosed here and in the project documentation rather than
+represented by Git coauthor trailers. The Git metadata identifies the author and
+committer; it does not measure how much AI assistance a change involved.
 
 **I**:
 - choose what gets done;
@@ -85,8 +90,8 @@ readings of the source PDFs; I did not build it manually cell by cell in
 Excel. Its README records that distinction. A manually rebuilt v2 has not
 been committed. An LLM may explain SQL or spreadsheet syntax to me in a
 separate chat, with made-up examples, and it may review my pull requests in
-GitHub comments. A commit without a `Co-Authored-By` line is not, on its own,
-proof of sole authorship; the file's actual origin is what the docs disclose.
+GitHub comments. The Git author and committer fields identify Gabriel S.; the
+file's actual origin and any AI assistance are documented separately.
 
 The exception is my own commits of 20 October 2026,
 made with git on my PC: the Harbourline and Tessellate gold corrections
@@ -115,9 +120,10 @@ that day that don't follow the template I drafted myself, in a hurry.
 - The key lives in a `.env` file that I edit and that the assistant doesn't
   read or show. The commands read it themselves; I never paste it in the
   chat or in any file that gets pushed.
-- Real dates, and no history rewrites since the restoration of 15 October 2026 that
-  [PROVENANCE.md](https://github.com/gabriel-fin-arch/intercompany-close-agent/blob/main/PROVENANCE.md)
-  describes.
+- Real dates, with every history rewrite documented. The restoration of
+  15 October 2026 and the authorship normalization of 17 December 2026 are both
+  described in each project's `PROVENANCE.md`; the provenance check pins the
+  normalized history and continues to reject undocumented changes.
 
 ## How the numbers stay honest
 

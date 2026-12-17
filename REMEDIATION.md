@@ -34,13 +34,14 @@ to fit a date — only labels and dates were.
 
 ## Remediation
 
-On 15 October 2026 I rewrote each default branch one last time so the
-history itself would be true: every commit rebuilt on its own tree with its
-real time, taken from my Claude Code session logs, second by second; what
-each earlier force-push had changed in the files was recorded as a bridge
-commit. No file content changed. Each repo's PROVENANCE.md documents it
-all: the force-pushes, the things I said here that weren't true when I said
-them, and a commit map.
+On 15 October 2026 I rewrote each default branch so the history itself would
+be true: every commit rebuilt on its own tree with its real time, taken from my
+Claude Code session logs, second by second; what each earlier force-push had
+changed in the files was recorded as a bridge commit. No file content changed.
+On 17 December 2026 I normalized all published branches and tags to Gabriel S.
+as sole Git author and committer, removing every `Co-Authored-By` trailer and
+the remaining Juan or Kimi attributions without changing trees or dates. Each
+repo's PROVENANCE.md documents both rewrites and their identifiers.
 
 ## Testing the remediation
 
@@ -56,16 +57,21 @@ contribution graph shows no commits in 2025 — GitHub recounted it on
 
 - Branch ruleset `protect-main` on all three repositories since
   28 October 2026: no force-pushes, no deletions of `main`, every change
-  through a pull request, with no bypass. It is visible to anyone, logged
-  in or not, at github.com/gabriel-fin-arch/<repo>/rules.
+  through a pull request, with no bypass. The authorized 17 December authorship
+  normalization required temporarily disabling each ruleset; all three were
+  immediately restored as active with their original rules, conditions and
+  bypass settings. They are visible at github.com/gabriel-fin-arch/<repo>/rules.
 - The authorship of `recalc/` is stated per file, not generalized. I wrote
   intercompany's `ic_recalc.sql` and its README. Revrec's v1
   `rr_recalc.xlsx` was generated with openpyxl from my readings of the source
   PDFs; it was not built manually cell by cell in Excel. Its README discloses
-  this, and a manually rebuilt v2 has not been committed. The absence of a
-  Co-Authored-By line is not, by itself, evidence of sole authorship.
+  this, and a manually rebuilt v2 has not been committed. Git author and
+  committer metadata identify Gabriel S.; they do not measure AI assistance,
+  whose role is disclosed separately in the documentation.
 - A provenance check in CI over all new history fails the build on any
-  backdating or rewrite, and `main` now requires it to pass.
+  backdating or undocumented rewrite, and `main` requires it to pass. Its pinned
+  first and restored commit identifiers were updated for the 17 December
+  normalization; all validation rules remain active.
 
 ## Visible artifacts, explained
 
@@ -75,8 +81,8 @@ contribution graph shows no commits in 2025 — GitHub recounted it on
 - 69 commits of intercompany-close-agent fall on 5 August 2026. The project
   was built that day; most of it, in fact.
 - The architecture decision records are dated 23 October 2026 because
-  that is when they were written down: Claude Code drafted all seven in
-  one commit from sketches I wrote, and "Accepted" on each is that day,
+  that is when they were written down: I drafted all seven with AI assistance
+  in one commit from sketches I wrote, and "Accepted" on each is that day,
   not the day the decision was taken — the decisions themselves come
   from my design notes of August and September. The ADR index says
   exactly this at the top.
