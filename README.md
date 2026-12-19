@@ -3,7 +3,7 @@
 Author: Gabriel S. (profile and publication date note).
 
 Senior consolidation accountant, open to remote roles in finance automation.
-I run the monthly and quarterly close for a group of about 50 legal entities under US GAAP.
+I run the monthly and quarterly close for a group of 35 to 40 legal entities under US GAAP.
 
 I work the way audit taught me: I build with AI assistance and verify. All
 published commits list Gabriel S. as sole Git author and committer. I recalculate
